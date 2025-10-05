@@ -1,0 +1,28 @@
+﻿@model IEnumerable<ST10449016_CLDV6212_ICE_Task_2.Models.CustomerEntity>
+@{
+    ViewData["Title"] = "Customers";
+}
+
+<h2>Customer Records</h2>
+
+<a href="/Table/Add" class="btn btn-primary mb-3">Add New Customer</a>
+
+<table class="table table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>City</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Email</td>
+                <td>@item.City</td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,9 @@
+namespace ST10449016_CLDV6212_ICE_Task_2.Models
+{
+    public class ErrorViewModel
+    {
+        public string? RequestId { get; set; }
+
+        public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
+    }
+}
